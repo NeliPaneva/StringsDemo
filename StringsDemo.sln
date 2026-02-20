@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringsDemo", "StringsDemo.csproj", "{45C3BDCF-AB1B-4F0C-AACE-C3F6E0EAC570}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basics", "..\Basics\Basics.csproj", "{39050025-66BB-4F7C-8B10-A3931B1DB2AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Find word", "..\Find word\Find word.csproj", "{BE73F9CC-B80A-4F29-B1C8-31CBD5601F82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReplaceWord", "..\ReplaceWord\ReplaceWord.csproj", "{1F7862D7-61BC-43D3-8DC3-E1F799ACDFE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoSpaces", "..\NoSpaces\NoSpaces.csproj", "{22871825-2023-4F1A-9E86-0A521E76AA52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DomainEmail", "..\DomainEmail\DomainEmail.csproj", "{B3629319-18EB-419B-B0EC-AACB18BCA25A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caesar", "..\Caesar\Caesar.csproj", "{AE6B2CED-57CC-412A-AC4C-EE65129065AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45C3BDCF-AB1B-4F0C-AACE-C3F6E0EAC570}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45C3BDCF-AB1B-4F0C-AACE-C3F6E0EAC570}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45C3BDCF-AB1B-4F0C-AACE-C3F6E0EAC570}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45C3BDCF-AB1B-4F0C-AACE-C3F6E0EAC570}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39050025-66BB-4F7C-8B10-A3931B1DB2AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39050025-66BB-4F7C-8B10-A3931B1DB2AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39050025-66BB-4F7C-8B10-A3931B1DB2AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39050025-66BB-4F7C-8B10-A3931B1DB2AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE73F9CC-B80A-4F29-B1C8-31CBD5601F82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE73F9CC-B80A-4F29-B1C8-31CBD5601F82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE73F9CC-B80A-4F29-B1C8-31CBD5601F82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE73F9CC-B80A-4F29-B1C8-31CBD5601F82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F7862D7-61BC-43D3-8DC3-E1F799ACDFE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F7862D7-61BC-43D3-8DC3-E1F799ACDFE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F7862D7-61BC-43D3-8DC3-E1F799ACDFE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F7862D7-61BC-43D3-8DC3-E1F799ACDFE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22871825-2023-4F1A-9E86-0A521E76AA52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22871825-2023-4F1A-9E86-0A521E76AA52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22871825-2023-4F1A-9E86-0A521E76AA52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22871825-2023-4F1A-9E86-0A521E76AA52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3629319-18EB-419B-B0EC-AACB18BCA25A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3629319-18EB-419B-B0EC-AACB18BCA25A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3629319-18EB-419B-B0EC-AACB18BCA25A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3629319-18EB-419B-B0EC-AACB18BCA25A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE6B2CED-57CC-412A-AC4C-EE65129065AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE6B2CED-57CC-412A-AC4C-EE65129065AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE6B2CED-57CC-412A-AC4C-EE65129065AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE6B2CED-57CC-412A-AC4C-EE65129065AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DAFCEF15-2240-4B88-9BC1-4080D3843259}
+	EndGlobalSection
+EndGlobal
